@@ -1,0 +1,7 @@
+1) Keeping the operands in the correct order when evaluating subtraction and division in the RPN calculator.
+
+2) Using push, pop, and is_empty made me think of the stack as the most recently added value. It was somewhat limiting because I could not directly access arbitrary elements.
+
+3) Using enqueue, dequeue, and size made me think of the queue as first-in, first-out instead of as a collection where I could access any element whenever I wanted.
+
+4) Arbitrary list indexing could have made it easier to use operands in the wrong order in evaluate() or accidentally change the order of calculation history. The stack and queue interfaces confine the avilable access such that it matches how the data is supposed to be used.
